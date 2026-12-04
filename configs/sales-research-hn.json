@@ -1,0 +1,14 @@
+{
+  "about": {
+    "product": "Prospect Brief",
+    "category": "AI account research for B2B sales",
+    "focus": "researching prospects and accounts, sales data quality, enrichment tools, AI SDR tools"
+  },
+  "sources": [
+    { "type": "hn", "query": "Clay enrichment", "limit": 100, "since": "2025-06-01" },
+    { "type": "hn", "query": "Apollo.io", "limit": 100, "since": "2025-06-01" },
+    { "type": "hn", "query": "AI SDR", "limit": 100, "since": "2025-06-01" },
+    { "type": "hn", "query": "sales prospecting tool", "limit": 100, "since": "2025-06-01" }
+  ],
+  "site": { "url": "https://github.com/luqiu01/prospect-brief", "selector": "article" }
+}

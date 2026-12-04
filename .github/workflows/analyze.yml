@@ -1,0 +1,29 @@
+name: Run an analysis
+
+# Run a config from the Actions tab. The report is attached to the run as an artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      config:
+        description: "Config file"
+        required: true
+        default: "configs/sales-research-hn.json"
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node bin/voc.mjs "$CONFIG" --out report
+        env:
+          CONFIG: ${{ inputs.config }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_MODEL: ${{ vars.ANTHROPIC_MODEL }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voc-report
+          path: report/

@@ -1,0 +1,8 @@
+{
+  "about": { "product": "Ledgerly", "category": "invoicing for freelancers" },
+  "sources": [
+    { "type": "csv", "path": "reviews.csv", "column": "review", "urlColumn": "url", "dateColumn": "date", "name": "reviews" },
+    { "type": "json", "path": "survey.json", "name": "survey" }
+  ],
+  "site": { "path": "site.html" }
+}

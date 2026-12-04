@@ -1,0 +1,15 @@
+{
+  "name": "voc-miner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn reviews, survey answers and Hacker News comments into customer themes with verified quotes and real counts, then find what your website doesn't say.",
+  "type": "module",
+  "engines": { "node": ">=18" },
+  "bin": { "voc": "bin/voc.mjs" },
+  "scripts": {
+    "voc": "node bin/voc.mjs",
+    "demo": "node scripts/demo.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "license": "MIT"
+}
